@@ -1,0 +1,24 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "cyber-auditor",
+  "displayName": "Cyber Auditor",
+  "version": "0.1.0",
+  "description": "Independent read-only cybersecurity auditor for secrets hygiene, infrastructure hardening, and ENISA ECSF / NIST SP 800-53A control assessments.",
+  "license": "MIT",
+  "keywords": [
+    "cybersecurity",
+    "security-audit",
+    "secrets-hygiene",
+    "config-hardening",
+    "owasp-asvs",
+    "nist-800-53a",
+    "enisa-ecsf",
+    "devsecops",
+    "cicd-security"
+  ],
+  "suggestedPrompts": [
+    "Audit this repository for hardcoded secrets, .gitignore gaps, and unsafe credential handling with masked output only.",
+    "Run a configuration hardening audit on our Dockerfiles, Compose files, GitHub Actions workflows, Kubernetes manifests, and Terraform.",
+    "Synthesize source, secrets, and config audit findings into an ENISA ECSF / NIST SP 800-53A control assessment report."
+  ]
+}

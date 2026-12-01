@@ -6,7 +6,7 @@ Source repository for specialized Antigravity (`agy`) role agents. Each narrow r
 
 - **One plugin per role**, named in lowercase kebab-case with a domain prefix (for example `cyber-cve-researcher`), because `agy plugin list` displays installed plugins in a flat global namespace.
 - **Directory layout**: `<domain>/<role-name>/` contains the native plugin root.
-- **Reuse first**: shared skills (such as `deep-research`, `role-builder`, `pdf`, `antislop*`) and shared MCP servers (`ddg-search`, `fetch`, `codebase-memory-mcp`) live globally under `~/.gemini/config/` and are never duplicated inside individual plugins.
+- **Reuse first**: shared skills (such as `deep-research`, `role-builder`, `security-audit`, `pdf`, `antislop*`) and shared MCP servers (`ddg-search`, `fetch`, `codebase-memory-mcp`) live globally under `~/.gemini/config/` and are never duplicated inside individual plugins.
 - **No global context pollution**: role-specific rules use `trigger: model_decision` or `trigger: glob` inside `rules/<name>.md`, not always-on `AGENTS.md`.
 - **No secrets in files**: credentials are never committed or written into configs.
 
@@ -14,7 +14,7 @@ Source repository for specialized Antigravity (`agy`) role agents. Each narrow r
 
 | Domain | Catalog | Built Plugins |
 |---|---|---|
-| `cybersecurity` | [cybersecurity/README.md](cybersecurity/README.md) | 1 (`cyber-cve-researcher` v0.1.0) |
+| `cybersecurity` | [cybersecurity/README.md](cybersecurity/README.md) | 2 (`cyber-cve-researcher` v0.1.0, `cyber-auditor` v0.1.0) |
 
 ## Build and Install Workflow
 
