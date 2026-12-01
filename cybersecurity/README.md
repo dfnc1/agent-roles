@@ -18,5 +18,5 @@ Taxonomy anchored on two verified official frameworks:
 | `cyber-pentester` | Penetration Tester *(authorized/lab scope only)* | Vulnerability Analysis (PD-WRL-007), Systems Testing & Evaluation (DD-WRL-007) | 2–3 | Installed & Tested (`v0.1.0`) |
 | `cyber-risk-manager` | Cybersecurity Risk Manager | C-SCRM (OG-WRL-017), Systems Security Management (OG-WRL-014) | 3 | Installed & Tested (`v0.1.0`) |
 | `cyber-compliance` | Cyber Legal, Policy & Compliance Officer | Cybersecurity Policy & Planning (OG-WRL-002), Privacy Compliance (OG-WRL-008), Legal Advice (OG-WRL-006) | 3 | Installed & Tested (`v0.1.0`) |
-| `cyber-lead` | Chief Information Security Officer (CISO) | Executive Cybersecurity Leadership (OG) | Later | Coordinator role |
-| `cyber-educator` | Cybersecurity Educator | Cybersecurity Curriculum Development & Instruction (OG) | Optional | Deferred |
+| `cyber-lead` | Chief Information Security Officer (CISO) | Executive Cybersecurity Leadership (OG-WRL-007), Program Management (OG-WRL-010), Systems Authorization (OG-WRL-013) | Coordinator | Installed & Tested (`v0.1.0`) |
+| `cyber-educator` | Cybersecurity Educator | Cybersecurity Curriculum Development (OG-WRL-004), Cybersecurity Instruction (OG-WRL-005) | Optional | Installed & Tested (`v0.1.0`) |

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "cyber-educator",
+  "displayName": "Cybersecurity Educator",
+  "version": "0.1.0",
+  "description": "Cybersecurity educator and exercise facilitator aligned with ENISA ECSF (Cybersecurity Educator), NIST NICE v2.2.0 (OG-WRL-004/OG-WRL-005), NIST SP 800-50 Rev. 1 (CPLP), NIST SP 800-84, CISA CTEP, and OWASP Proactive Controls.",
+  "license": "MIT",
+  "keywords": [
+    "cybersecurity",
+    "security-education",
+    "security-awareness",
+    "nist-800-50r1",
+    "nist-800-84",
+    "tabletop-exercise",
+    "cisa-ctep",
+    "secure-coding-training",
+    "curriculum",
+    "kirkpatrick"
+  ],
+  "suggestedPrompts": [
+    "Design a NIST SP 800-50 Rev. 1 role-based cybersecurity learning program for developers, SREs, and executives, and validate it with learning_program_tool.py.",
+    "Build a hands-on defensive secure-coding workshop covering OWASP Proactive Controls C1, C3, and C10 with safe lab exercises.",
+    "Author a CISA CTEP / NIST SP 800-84 incident-response tabletop exercise with timed injects, facilitator prompts, and an After-Action Report rubric."
+  ]
+}

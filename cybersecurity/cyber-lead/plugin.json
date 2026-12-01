@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "cyber-lead",
+  "displayName": "Cybersecurity Lead (CISO Coordinator)",
+  "version": "0.1.0",
+  "description": "Executive cybersecurity leader and multi-role coordinator aligned with ENISA ECSF (CISO), NIST NICE v2.2.0 (OG-WRL-007/010/013), NIST CSF 2.0 (GV), NIST SP 800-55 Vol. 1-2, and NIST SP 800-100.",
+  "license": "MIT",
+  "keywords": [
+    "cybersecurity",
+    "ciso",
+    "leadership",
+    "orchestration",
+    "nist-csf-2-0",
+    "nist-800-55",
+    "ato",
+    "release-gate",
+    "security-strategy",
+    "security-metrics"
+  ],
+  "suggestedPrompts": [
+    "Route this multi-domain product launch security review across our 11 specialist cybersecurity plugins in the right dependency order.",
+    "Design a NIST SP 800-55 Vol. 1-2 security KPI/KRI measurement program and validate thresholds with program_gate_tool.py validate-metrics.",
+    "Run a Go-Live / Systems Authorization (ATO) security gate synthesizing architecture, audit, pentest, risk, and compliance evidence."
+  ]
+}
