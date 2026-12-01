@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "cyber-implementer",
+  "displayName": "Cyber Implementer",
+  "version": "0.1.0",
+  "description": "Hands-on security engineering role for CWE root-cause code remediation, secure-by-default controls, SLSA/OpenSSF/NIST 800-190 build and runtime hardening, and automated security regression testing.",
+  "license": "MIT",
+  "keywords": [
+    "cybersecurity",
+    "secure-coding",
+    "remediation",
+    "cwe",
+    "owasp-proactive-controls",
+    "nist-ssdf",
+    "slsa",
+    "openssf-hardening",
+    "devsecops",
+    "security-testing"
+  ],
+  "suggestedPrompts": [
+    "Remediate these security audit findings at their CWE root cause with minimal diffs and add automated security regression tests.",
+    "Implement OWASP Proactive Controls secure defaults (headers, fail-closed authz, structured security logging, and env-based secret injection) in this service.",
+    "Harden our Dockerfile, GitHub Actions CI workflows, Kubernetes manifests, and C/C++ build flags, then verify with remediation_verify.py."
+  ]
+}
