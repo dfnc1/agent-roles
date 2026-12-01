@@ -10,7 +10,7 @@ Taxonomy anchored on two verified official frameworks:
 |---|---|---|---|---|
 | `cyber-cve-researcher` | Cybersecurity Researcher | Vulnerability Analysis (PD), Tech R&D (DD) | 1 | Installed & Tested (`v0.1.0`) |
 | `cyber-auditor` | Cybersecurity Auditor | Software Security Assessment (DD), Security Control Assessment (OG) | 1 | Installed & Tested (`v0.1.0`; pairs with global Cloudflare `security-audit`) |
-| `cyber-architect` | Cybersecurity Architect | Cybersecurity Architecture (DD) | 1 | Planned |
+| `cyber-architect` | Cybersecurity Architect | Cybersecurity Architecture (DD) | 1 | Installed & Tested (`v0.1.0`) |
 | `cyber-implementer` | Cybersecurity Implementer | Secure Software/Systems Development (DD), Systems Security Analysis (IO) | 1–2 | Planned |
 | `cyber-incident-responder` | Cyber Incident Responder | Defensive Cybersecurity (PD), Incident Response (PD) | 2 | Planned |
 | `cyber-threat-intel` | Cyber Threat Intelligence Specialist | Threat Analysis (PD) | 2 | Planned |
