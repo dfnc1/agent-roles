@@ -14,7 +14,7 @@ Source repository for specialized Antigravity (`agy`) role agents. Each narrow r
 
 | Domain | Catalog | Built Plugins |
 |---|---|---|
-| `cybersecurity` | [cybersecurity/README.md](cybersecurity/README.md) | 4 (`cyber-cve-researcher` v0.1.0, `cyber-auditor` v0.1.0, `cyber-architect` v0.1.0, `cyber-implementer` v0.1.0) |
+| `cybersecurity` | [cybersecurity/README.md](cybersecurity/README.md) | 10 (`cyber-cve-researcher`, `cyber-auditor`, `cyber-architect`, `cyber-implementer`, `cyber-incident-responder`, `cyber-threat-intel`, `cyber-forensics`, `cyber-pentester`, `cyber-risk-manager`, `cyber-compliance` — all `v0.1.0`) |
 
 ## Build and Install Workflow
 

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "cyber-risk-manager",
+  "displayName": "Cybersecurity Risk Manager",
+  "version": "0.1.0",
+  "description": "Cybersecurity risk manager aligned with ENISA ECSF, NIST NICE v2.2.0 (OG-WRL-017/OG-WRL-014), NIST SP 800-30 Rev. 1, NIST CSF 2.0, NIST SP 800-161 Rev. 1 (C-SCRM), ISO/IEC 27005, and FAIR.",
+  "license": "MIT",
+  "keywords": [
+    "cybersecurity",
+    "risk-management",
+    "nist-800-30",
+    "nist-csf-2-0",
+    "c-scrm",
+    "nist-800-161",
+    "iso-27005",
+    "fair",
+    "risk-register",
+    "governance"
+  ],
+  "suggestedPrompts": [
+    "Assess inherent and residual cybersecurity risks for our cloud billing platform using NIST SP 800-30 Rev. 1 and populate a validated risk register.",
+    "Conduct a NIST SP 800-161 Rev. 1 C-SCRM vendor and software supply-chain risk assessment for this critical SaaS dependency.",
+    "Map our current control posture to NIST CSF 2.0 functions (GV-RC) and draft a board-level cybersecurity risk summary."
+  ]
+}

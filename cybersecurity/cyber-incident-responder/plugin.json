@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "cyber-incident-responder",
+  "displayName": "Cyber Incident Responder",
+  "version": "0.1.0",
+  "description": "Incident response and defensive operations specialist aligned with NIST SP 800-61 Rev. 3 (CSF 2.0), FIRST CSIRT, MITRE ATT&CK, and Sigma detection engineering.",
+  "license": "MIT",
+  "keywords": [
+    "cybersecurity",
+    "incident-response",
+    "nist-800-61r3",
+    "csf-2-0",
+    "soc",
+    "sigma",
+    "detection-engineering",
+    "containment",
+    "post-incident-review",
+    "mitre-attack"
+  ],
+  "suggestedPrompts": [
+    "Triage these suspicious auth and process alerts, classify severity, scope blast radius, and initialize an incident ledger.",
+    "Draft an evidence-preserving containment, eradication, and verified recovery plan for a compromised CI/CD token.",
+    "Author a portable Sigma detection rule mapped to MITRE ATT&CK and verify it offline with ir_ledger_tool.py check-sigma."
+  ]
+}

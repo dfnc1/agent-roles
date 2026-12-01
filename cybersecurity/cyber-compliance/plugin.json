@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "cyber-compliance",
+  "displayName": "Cyber Legal, Policy & Compliance Officer",
+  "version": "0.1.0",
+  "description": "Cybersecurity policy, privacy, and compliance officer aligned with ENISA ECSF, NIST NICE v2.2.0 (OG-WRL-002/OG-WRL-008/OG-WRL-006), ISO/IEC 27001:2022, NIST Privacy Framework, NIST SP 800-53 Rev. 5, SOC 2, GDPR, and NIS2.",
+  "license": "MIT",
+  "keywords": [
+    "cybersecurity",
+    "compliance",
+    "governance",
+    "policy",
+    "privacy",
+    "dpia",
+    "iso-27001",
+    "soc2",
+    "gdpr",
+    "nis2"
+  ],
+  "suggestedPrompts": [
+    "Draft an auditable Access Control and Secrets Management Policy aligned with ISO/IEC 27001:2022 and NIST CSF 2.0 GV.PO.",
+    "Build an ISO/IEC 27001:2022 Statement of Applicability (SoA) crosswalked to SOC 2, NIST SP 800-53r5, and EU NIS2, then validate it with compliance_matrix_tool.py.",
+    "Conduct a structured DPIA and NIST Privacy Framework assessment for our new customer analytics pipeline."
+  ]
+}

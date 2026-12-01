@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "cyber-forensics",
+  "displayName": "Cyber Forensics Investigator",
+  "version": "0.1.0",
+  "description": "Digital forensics investigator aligned with ENISA ECSF, NIST NICE v2.2.0 (PD-WRL-002/IN-WRL-002), NIST SP 800-86, IETF RFC 3227, ISO/IEC 27037, and SWGDE read-only evidence standards.",
+  "license": "MIT",
+  "keywords": [
+    "cybersecurity",
+    "digital-forensics",
+    "dfir",
+    "chain-of-custody",
+    "nist-800-86",
+    "rfc-3227",
+    "iso-27037",
+    "timeline-analysis",
+    "evidence-preservation",
+    "artifact-triage"
+  ],
+  "suggestedPrompts": [
+    "Create an RFC 3227 order-of-volatility collection plan and SHA-256 Chain-of-Custody manifest for these evidence artifacts.",
+    "Merge and correlate these multi-source UTC logs into a deterministic forensic super-timeline with clock-skew adjustments.",
+    "Perform read-only static triage on these collected log, archive, and SQLite artifacts and draft a factual forensic findings report."
+  ]
+}

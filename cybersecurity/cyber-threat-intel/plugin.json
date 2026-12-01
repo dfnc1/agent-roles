@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "cyber-threat-intel",
+  "displayName": "Cyber Threat Intelligence",
+  "version": "0.1.0",
+  "description": "Cyber threat intelligence analyst aligned with ENISA ECSF, NIST NICE v2.2.0 (PD-WRL-006), OASIS STIX 2.1, FIRST TLP 2.0, MITRE ATT&CK, Diamond Model, and Admiralty/ICD 203 tradecraft.",
+  "license": "MIT",
+  "keywords": [
+    "cybersecurity",
+    "threat-intelligence",
+    "cti",
+    "stix-2-1",
+    "tlp-2-0",
+    "mitre-attack",
+    "diamond-model",
+    "ioc",
+    "admiralty-scale",
+    "icd-203"
+  ],
+  "suggestedPrompts": [
+    "Extract and defang IOCs from this intrusion advisory and package them into a validated STIX 2.1 bundle with TLP:AMBER+STRICT.",
+    "Map this campaign's behaviors to MITRE ATT&CK techniques and the Diamond Model of Intrusion Analysis.",
+    "Write an Admiralty-rated, ICD 203 confidence-calibrated threat brief and hand off high-value TTP detection requirements to cyber-incident-responder."
+  ]
+}
