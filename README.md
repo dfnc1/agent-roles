@@ -1,0 +1,21 @@
+# Roles-Agent
+
+Source repository for specialized Antigravity (`agy`) role agents. Each narrow role is packaged as one native Antigravity plugin (`plugin.json`, `skills/`, optional `rules/`, optional `agents/`, optional `mcp_config.json`) and installed globally across all workspaces.
+
+## Conventions
+
+- **One plugin per role**, named in lowercase kebab-case with a domain prefix (for example `cyber-cve-researcher`), because `agy plugin list` displays installed plugins in a flat global namespace.
+- **Directory layout**: `<domain>/<role-name>/` contains the native plugin root.
+- **Reuse first**: shared skills (such as `deep-research`, `role-builder`, `pdf`, `antislop*`) and shared MCP servers (`ddg-search`, `fetch`, `codebase-memory-mcp`) live globally under `~/.gemini/config/` and are never duplicated inside individual plugins.
+- **No global context pollution**: role-specific rules use `trigger: model_decision` or `trigger: glob` inside `rules/<name>.md`, not always-on `AGENTS.md`.
+- **No secrets in files**: credentials are never committed or written into configs.
+
+## Domains
+
+| Domain | Catalog | Built Plugins |
+|---|---|---|
+| `cybersecurity` | [cybersecurity/README.md](cybersecurity/README.md) | 1 (`cyber-cve-researcher` v0.1.0) |
+
+## Build and Install Workflow
+
+Use the global `role-builder` skill to research, audit, assemble, validate (`agy plugin validate <dir> --strict` and `upk audit <dir> --agent agy`), install (`agy plugin install <dir>`), and test each new role plugin.
