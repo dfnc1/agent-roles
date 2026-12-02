@@ -10,7 +10,7 @@ description: >-
 
 Answers Threat Modeling Manifesto **Q2 (*What can go wrong?*)** and **Q4 (*Did we do a good enough job?*)** by systematically eliciting threats anchored to an existing Decomposition Ledger and verifying coverage programmatically.
 
-Read [references/stride-linddun-guide.md](references/stride-linddun-guide.md) for the exact STRIDE-per-Element matrix, STRIDE-per-Interaction boundary rules, LINDDUN privacy triggers, Attack Tree notation, and Q4 exit criteria.
+Read [references/stride-linddun-guide.md](references/stride-linddun-guide.md) for the exact STRIDE-per-Element matrix, STRIDE-per-Interaction boundary rules, LINDDUN privacy triggers, Attack Tree notation, and Q4 exit criteria. When the target architecture includes LLMs, RAG pipelines, persistent agent memory, or MCP/tool-calling agents, also read [references/ai-agentic-threat-guide.md](references/ai-agentic-threat-guide.md).
 
 ## Prerequisites
 
@@ -25,7 +25,8 @@ Work systematically across the declared DFD; every threat (`THR-001`, `THR-002`,
 1. **STRIDE-per-Interaction (Trust-Boundary Crossings First)**: Inspect every flow with `crosses_boundary: true` (`DF-*`). Evaluate Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, and Elevation of Privilege across the sender, channel, receiver, and carried `data_assets`.
 2. **STRIDE-per-Element**: Walk declared `external_entity`, `process`, and `data_store` components using the applicability matrix in [references/stride-linddun-guide.md](references/stride-linddun-guide.md).
 3. **LINDDUN Privacy Lens (When PII / Personal Data Is in Scope)**: Tag affected threats with applicable LINDDUN codes (`L`, `I`, `Nr`, `D`, `Dd`, `U`, `Nc`) whenever personal, behavioral, or regulated user data crosses a boundary or enters storage/logs.
-4. **Attack Trees (Optional for Critical Chains)**: For `critical` or high-impact multi-step compromise paths (e.g., token theft → privilege escalation → data exfiltration), add a concise AND/OR Attack Tree showing concrete preconditions and chokepoints.
+4. **AI / Agentic Lens (When LLMs, RAG, Memory, or MCP Tools Are in Scope)**: Cross-check boundary crossings between untrusted content, model/memory context, and privileged tool sinks against **MITRE ATLAS (v2026.11)** (`AML.T0051.001`, `AML.T0053`, `AML.T0070`, `AML.T0080.000`, `AML.T0086`, `AML.T0110.000`) and **OWASP Top 10 for LLM Applications 2025** (`LLM01:2025`–`LLM10:2025`) per [references/ai-agentic-threat-guide.md](references/ai-agentic-threat-guide.md). Treat model output and MCP metadata as untrusted; require deterministic architectural controls (PEP authz, action binding, tenant-scoped retrieval, egress controls) rather than prompt-only guardrails.
+5. **Attack Trees (Optional for Critical Chains)**: For `critical` or high-impact multi-step compromise paths (e.g., token theft → privilege escalation → data exfiltration), add a concise AND/OR Attack Tree showing concrete preconditions and chokepoints.
 
 ### 2. Record Concrete Responses & Verification Criteria
 

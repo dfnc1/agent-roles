@@ -9,7 +9,7 @@ Strictly offline and key-free: zero extra MCP servers, zero third-party intellig
 | Stage | Focus | Plugin Skill |
 |---|---|---|
 | **1. IOC Extraction & STIX 2.1** | Extract, deduplicate, defang, and package indicators into validated STIX 2.1 bundles with FIRST TLP 2.0 markings | `ioc-extraction-and-stix` |
-| **2. TTP & Diamond Mapping** | Map adversary behaviors to MITRE ATT&CK and Diamond Model vertices (Adversary, Capability, Infrastructure, Victim) | `ttp-attack-mapping` |
+| **2. TTP & Diamond Mapping** | Map adversary behaviors to MITRE ATT&CK (plus **MITRE ATLAS v2026.11** for AI/agentic threats) and Diamond Model vertices (Adversary, Capability, Infrastructure, Victim) | `ttp-attack-mapping` |
 | **3. Threat Brief & Assessment** | Produce Admiralty-rated, ICD 203 confidence-calibrated threat briefs explicitly listing assumptions and intelligence gaps | `threat-actor-campaign-brief` |
 | **4. Detection & Design Handoff** | Translate durable top-of-Pyramid-of-Pain TTPs into detection requirements (`cyber-incident-responder`) and threat inputs (`cyber-architect`) | `cti-detection-handoff` |
 

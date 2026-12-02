@@ -35,10 +35,11 @@ The script checks:
 
 Check availability with `command -v`—do **not** install tools during an audit:
 
-- `hadolint <Dockerfile>` — Dockerfile best-practice and security linting.
-- `zizmor <repo>` — deep GitHub Actions security analysis (`CICD-SEC-*`).
-- `checkov -d <target-path> --quiet` — Terraform/Kubernetes/Docker misconfiguration checks.
-- `trivy config <target-path>` — **config/misconfiguration scanning ONLY**. **NEVER** run `trivy vuln`, `trivy fs --scanners vuln`, or `trivy image` vulnerability scans (CVE triage belongs strictly to `cyber-cve-researcher`).
+- `zizmor --offline --format sarif <target-path>` (or `--format json`) — deep GitHub Actions, Dependabot, and pre-commit security analysis (`CICD-SEC-*`). When workflows invoke AI coding agents (Claude Code, Gemini CLI, Codex, Copilot), also apply global `agentic-actions-auditor`.
+- `trivy config --format sarif <target-path>` (or `--format json`) — **config/misconfiguration scanning ONLY** (Dockerfile, Compose, K8s, Terraform, Helm). **NEVER** run `trivy vuln`, `trivy fs --scanners vuln`, or `trivy image` vulnerability scans (CVE triage belongs strictly to `cyber-cve-researcher`).
+- `opengrep scan --sarif --config <rules-path> <target-path>` (paired with global `opengrep` and `sarif-parsing`) — deterministic AST/taint SAST and IaC pattern checks without external login.
+- `hadolint <Dockerfile>` — Dockerfile AST + ShellCheck security linting (when installed).
+- `checkov -d <target-path> --quiet` — additional Terraform/Kubernetes/Docker misconfiguration checks (when installed).
 
 ### 3. Manual context review against baselines
 

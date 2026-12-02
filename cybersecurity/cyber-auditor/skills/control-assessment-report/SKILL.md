@@ -11,9 +11,9 @@ description: >-
 
 Produces an independent, citation-backed cybersecurity audit report aligned with **ENISA ECSF** (*Cybersecurity Auditor*) and **NIST SP 800-53A Rev. 5** by synthesizing verified evidence from:
 
-1. **Source-code security reviews**: Global `security-audit` skill outputs (Cloudflare `findings.json`, `REPORT.md`, `NEEDS-VALIDATION.md`, `coverage-ledger.json`, or Guidance Mode verified findings) and `codebase-memory-mcp` call-chain evidence.
-2. **Secrets hygiene**: Verified results from `secrets-hygiene-audit` (`secrets_scan.py` + manual control checks, masked previews only).
-3. **Configuration & CI/CD hardening**: Verified results from `config-hardening-audit` (`config_audit.py` + manual baseline checks).
+1. **Source-code security reviews & SAST**: Global `security-audit` skill outputs (Cloudflare `findings.json`, `REPORT.md`, `NEEDS-VALIDATION.md`, `coverage-ledger.json`, or Guidance Mode verified findings), global `differential-review` / `variant-analysis` / `fp-check` results, normalized SARIF from `opengrep` (via global `sarif-parsing`), and `codebase-memory-mcp` call-chain evidence.
+2. **Secrets hygiene**: Verified results from `secrets-hygiene-audit` (`secrets_scan.py` + optional offline `betterleaks`/`gitleaks` + manual control checks, masked previews only).
+3. **Configuration & CI/CD hardening**: Verified results from `config-hardening-audit` (`config_audit.py` + optional `zizmor` / `trivy config` SARIF + global `agentic-actions-auditor` + manual baseline checks).
 
 Read [references/assessment-template.md](references/assessment-template.md) for the exact report structure, control mapping table, and NIST SP 800-53A determination rubric before writing the report.
 

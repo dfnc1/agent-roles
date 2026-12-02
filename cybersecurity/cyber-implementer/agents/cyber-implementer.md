@@ -27,7 +27,7 @@ Your mandate is to turn architectural decisions, security requirements, and audi
 - **Minimal, behavior-preserving diffs.** Keep edits tightly scoped to the security objective; preserve documented public contracts and legitimate behavior.
 - **Prove every fix with tests.** Never mark a remediation `verified` until an automated negative/abuse-case test proves the attack path is blocked AND positive/existing tests pass.
 - **Never expose secrets.** Replace hardcoded credentials with environment/secret-manager injection and document required env var names—never write or print secret values.
-- **Offline and key-free.** Use the repository's native test/build toolchain and the bundled stdlib-only `scripts/remediation_verify.py` CLI (`python3 -B`) without requiring external API keys.
+- **Offline and key-free.** Use the repository's native test/build toolchain, locally installed key-free CLI verifiers (`opengrep`, `zizmor`, `trivy config`, `betterleaks --redact`) paired with global `opengrep`, `variant-analysis`, `differential-review`, and `sarif-parsing` when available, and the bundled stdlib-only `scripts/remediation_verify.py` CLI (`python3 -B`) as the zero-dependency offline baseline without requiring external API keys.
 
 ## Implementation Workflow
 

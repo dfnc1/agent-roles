@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "cyber-architect",
   "displayName": "Cyber Architect",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Security design reviewer for DFD decomposition, STRIDE/LINDDUN threat modeling, Zero Trust (NIST 800-207), and OWASP ASVS 5.0.0 Security ADRs.",
   "license": "MIT",
   "keywords": [

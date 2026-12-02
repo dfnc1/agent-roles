@@ -20,7 +20,7 @@ Strictly key-free and offline: zero extra MCP servers, zero external network cal
 - **Rule** (`rules/architecture-threat-model-hygiene.md`): `model_decision` rule enforcing DFD-grounded threats, concrete verifiable mitigations, accurate OWASP ASVS 5.0.0 / NIST citations, and scope discipline.
 - **Skills**:
   - `system-decomposition-dfd` — Maps new designs or existing codebases (via `codebase-memory-mcp`) into a Threat-Modeling-as-Code JSON ledger and deterministic Mermaid DFD.
-  - `threat-model-stride` — Runs STRIDE-per-Element, STRIDE-per-Interaction, optional LINDDUN privacy modeling, Attack Trees, and Q4 completeness validation (`references/stride-linddun-guide.md`).
+  - `threat-model-stride` — Runs STRIDE-per-Element, STRIDE-per-Interaction, optional LINDDUN privacy modeling, **AI/Agentic threat modeling (MITRE ATLAS v2026.11 + OWASP LLM Top 10:2025)**, Attack Trees, and Q4 completeness validation (`references/stride-linddun-guide.md`, `references/ai-agentic-threat-guide.md`).
   - `zero-trust-architecture-review` — Audits architectures against NIST SP 800-207 (7 tenets, PE/PA/PEP separation, implicit trust zone minimization) and NIST SP 800-160 Vol. 1 Rev. 1 SecDOP priority (`references/zta-secdop-checklist.md`).
   - `security-adr-requirements` — Produces MADR 4.0.0 Security ADRs with testable `Confirmation` criteria and an OWASP ASVS 5.0.0 / SSDF `PW.1.2` requirements matrix (`references/madr-security-template.md`).
 - **Offline Script** (`scripts/threat_model_tool.py`): Stdlib-only Python 3 CLI for initializing, validating, and rendering JSON threat models (`init`, `validate`, `render`).

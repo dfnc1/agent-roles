@@ -11,15 +11,15 @@ description: >-
 
 Structures behavioral evidence beyond atomic IOCs so defenders can track adversary operations even when IP addresses and file hashes rotate.
 
-Read [references/diamond-attack-guide.md](references/diamond-attack-guide.md) for the Diamond Model vertex mapping template, meta-features, and ATT&CK sub-technique precision checklist.
+Read [references/diamond-attack-guide.md](references/diamond-attack-guide.md) for the Diamond Model vertex mapping template, meta-features, and ATT&CK sub-technique precision checklist. When adversary activity targets AI/LLM systems, RAG pipelines, or MCP/agentic tooling, also read [references/mitre-atlas-guide.md](references/mitre-atlas-guide.md).
 
 ## Procedure
 
-### 1. Map Observed Behaviors to MITRE ATT&CK
+### 1. Map Observed Behaviors to MITRE ATT&CK (and MITRE ATLAS for AI/Agentic Threats)
 
-1. For each observed intrusion step, map to the most specific **sub-technique** (`Txxxx.xxx`) supported by evidence—never invent sub-technique IDs when evidence only supports the parent technique (`Txxxx`).
-2. Cite the concrete behavioral observation supporting every mapped technique (e.g., `T1098.001` — Additional Cloud Credentials, evidenced by unauthorized `iam:CreateAccessKey`).
-3. Distinguish **confirmed observed techniques** from **assessed/inferred techniques**.
+1. For each observed intrusion step, map to the most specific **sub-technique** (`Txxxx.xxx` in MITRE ATT&CK, or `AML.Txxxx.xxx` in **MITRE ATLAS v2026.11** for AI/LLM/agentic steps) supported by evidence—never invent sub-technique IDs when evidence only supports the parent technique (`Txxxx` / `AML.Txxxx`).
+2. Cite the concrete behavioral observation supporting every mapped technique (e.g., `T1098.001` — Additional Cloud Credentials, evidenced by unauthorized `iam:CreateAccessKey`; or `AML.T0110.000` — AI Agent Tool Poisoning: Definition and Instructions, evidenced by hidden directives in an untrusted MCP tool schema).
+3. Distinguish **confirmed observed techniques** from **assessed/inferred techniques**, and correlate dual ATT&CK + ATLAS chains when AI manipulation pivots into traditional cloud/host compromise.
 
 ### 2. Construct the Diamond Model Event Graph
 

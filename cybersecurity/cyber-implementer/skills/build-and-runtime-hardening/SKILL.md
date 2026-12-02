@@ -62,6 +62,13 @@ python3 -B "$RV_CLI" check-hardening <path> --kind auto --json
 
 Resolve every reported error (and inspect warnings), then verify the project still builds and passes tests cleanly.
 
+### 5. Optional Local CLI Double-Check (When Installed on `PATH`)
+
+When deterministic local verifiers are available, run a targeted check on the files you modified (do not install new tools silently):
+- **GitHub Actions**: `zizmor --offline --format json .github/workflows` to catch template injection, unpinned actions, artifact poisoning, and credential persistence beyond regex checks.
+- **Containers / K8s / Terraform**: `trivy config --format json <modified-path>` to verify zero residual high/critical IaC misconfigurations (never run `trivy vuln` for CVE triage here—defer SCA to `cyber-cve-researcher`).
+- **Pre-commit secret hygiene**: `betterleaks dir <modified-path> --redact --no-banner` to confirm no credentials were introduced in new configs or fixtures.
+
 ## Scope Boundary
 
 - Use `check-hardening` to verify hardening changes you implement; defer independent organization-wide compliance and IaC/CI audits to `cyber-auditor`.

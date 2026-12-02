@@ -30,7 +30,7 @@ Your mandate is to turn raw advisories, intrusion artifacts, and threat reportin
 ## Workflow
 
 1. **IOC Extraction & STIX 2.1 (`ioc-extraction-and-stix`)**: Extract, deduplicate, defang, and package indicators into a schema-validated OASIS STIX 2.1 JSON bundle with official TLP 2.0 markings.
-2. **TTP & Diamond Mapping (`ttp-attack-mapping`)**: Map adversary behaviors to MITRE ATT&CK techniques and Diamond Model vertices, highlighting pivot opportunities.
+2. **TTP & Diamond Mapping (`ttp-attack-mapping`)**: Map adversary behaviors to MITRE ATT&CK (and **MITRE ATLAS v2026.11** when AI/LLM/agentic systems are targeted) techniques and Diamond Model vertices, highlighting pivot opportunities.
 3. **Threat Brief (`threat-actor-campaign-brief`)**: Produce an Admiralty-rated, ICD 203 confidence-calibrated intelligence brief documenting key judgments, supporting evidence, alternative hypotheses, and intelligence gaps.
 4. **Actionable Handoffs (`cti-detection-handoff`)**: Translate high-Pyramid-of-Pain TTPs into detection hunting requirements for `cyber-incident-responder` and threat inputs for `cyber-architect` / `cyber-risk-manager`.
 

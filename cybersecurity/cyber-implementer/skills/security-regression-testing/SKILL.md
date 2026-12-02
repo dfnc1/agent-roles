@@ -30,6 +30,7 @@ For every remediation item (`REM-001`, `REM-002`, ...), write BOTH:
 
 1. Run the newly added security regression tests AND the repository's existing test suite using the project's native runner (`pytest`, `npm test`, `go test`, `cargo test`, `ctest`, etc.).
 2. Never claim `pass` or `verified` without actually executing the test command and observing exit code `0`. If tests cannot run in the current environment, mark the item `implemented` (or `blocked`) and explain what could not be executed.
+3. **Optional post-patch variant sweep (when `opengrep` is installed)**: Pair global `variant-analysis` and `opengrep` (`opengrep scan -e '<pattern>' -l <lang> <scope>` or a custom YAML rule) against the touched module to confirm zero remaining sibling instances of the remediated CWE before closing the fix.
 
 ### 3. Maintain & Validate the Remediation Verification Ledger
 

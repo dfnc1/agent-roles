@@ -17,6 +17,8 @@ An Antigravity role plugin providing an independent, read-only cybersecurity aud
 ## Synergy and Scope Boundaries
 
 - **Global `security-audit` (Cloudflare, MIT, `~/.gemini/config/skills/security-audit/`)**: Reused for deep source-code vulnerability hunting, trust-boundary analysis, and validated `findings.json` / Guidance Mode reviews—not duplicated here.
+- **Global Security Skills (`opengrep`, `differential-review`, `sarif-parsing`, `variant-analysis`, `fp-check`, `agentic-actions-auditor`)**: Reused for PR diff audits, AST/taint SAST (`opengrep`), SARIF normalization, bug-variant hunting, false-positive refutation, and AI-agent GitHub Actions workflow audits.
+- **Local Deterministic CLI Scanners (key-free, offline)**: Automatically leveraged when installed on `PATH`—`opengrep` (SAST/SARIF), `betterleaks` (`--redact`, offline secrets), `zizmor` (`--offline`, GitHub Actions), and `trivy config` (misconfiguration only, never `trivy vuln`)—with bundled `scripts/secrets_scan.py` and `scripts/config_audit.py` as zero-dependency offline baselines.
 - **Global `codebase-memory-mcp`**: Reused to trace call graphs, verify reachability across source boundaries, and validate index coverage during source reviews.
 - **Sibling `cyber-cve-researcher` plugin**: Strictly separated. All dependency CVE lookups, OSV/NVD/GHSA queries, CISA KEV, FIRST EPSS, CERT/CC SSVC prioritization, OpenVEX v0.2.0 statements, SBOM SCA, and dependency patch planning belong exclusively to `cyber-cve-researcher`.
 

@@ -36,6 +36,7 @@ When Git history coverage is in scope, add `--git-history <N>` (for example, `--
 
 Check whether local secret scanners are already on `PATH`—do **not** install tools during an audit:
 
+- If `command -v betterleaks >/dev/null`: run `betterleaks dir <target-path> --redact --no-banner` (or `betterleaks git <target-path> --redact --no-banner` for history). Always pass `--redact` and **never** run active secret validation/revocation against external vendor APIs without explicit user consent.
 - If `command -v gitleaks >/dev/null`: run `gitleaks detect --source <target-path> --no-git --redact` (or `gitleaks git <target-path> --redact` for history). Always pass `--redact`.
 - If `command -v trufflehog >/dev/null`: run `trufflehog filesystem <target-path> --no-verification` (or `git file://<abs-path> --no-verification`). **Never** omit `--no-verification` without explicit user consent, and redact any raw output before quoting.
 

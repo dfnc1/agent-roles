@@ -30,6 +30,7 @@ Strictly offline and key-free: zero extra MCP servers, zero external network cal
 - **`cyber-auditor` + global `security-audit`**: Own independent read-only post-hoc SAST reviews, secrets scanning, IaC/CI audits, and NIST SP 800-53A control assessments. `cyber-implementer` consumes their findings and fixes them—never self-certifying an independent compliance audit.
 - **`cyber-cve-researcher`**: Owns CVE/GHSA/OSV lookups, CISA KEV/EPSS enrichment, CERT/CC SSVC triage, OpenVEX v0.2.0 statements, and dependency upgrade plans. `cyber-implementer` applies approved upgrades/mitigations and verifies regressions.
 - **`codebase-memory-mcp` (global)**: Reused before editing security-critical paths to map callers, callees, and blast radius.
+- **Local CLI verifiers & global skills (optional enrichment)**: Uses `opengrep` (with global `opengrep` & `variant-analysis`), `zizmor --offline`, `trivy config`, and `betterleaks --redact` when installed on `PATH` to double-check patches and hardening edits alongside `remediation_verify.py`.
 
 ## Offline CLI Usage (`scripts/remediation_verify.py`)
 
