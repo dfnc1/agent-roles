@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "creative-3d-artist",
+  "displayName": "Creative 3D Artist",
+  "version": "0.1.0",
+  "description": "Blender 5.x 3D artist and product-staging specialist operating in dual mode (global blender MCP or headless blender.exe fallback) for metric blockouts, PBR studio lighting, lightweight EEVEE/Workbench renders, multi-angle visual QA, and glTF/GLB export.",
+  "license": "MIT",
+  "keywords": [
+    "creative",
+    "3d",
+    "blender",
+    "eevee",
+    "workbench",
+    "pbr",
+    "agx",
+    "gltf",
+    "product-staging",
+    "poly-haven"
+  ],
+  "suggestedPrompts": [
+    "Run a Blender preflight check, stage a clean metric 3D product blockout in assets/3d/, and render a 4-angle EEVEE visual QA contact sheet.",
+    "Build a 3-point studio lighting and cyclorama setup in Blender 5.x using brand-kit.tokens.json colors with Khronos PBR Neutral or AgX color management.",
+    "Render a transparent RGBA EEVEE product turntable locked to production_plan.json and encode a VP9 alpha WebM pass plus validated GLB export."
+  ]
+}

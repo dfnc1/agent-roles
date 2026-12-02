@@ -15,7 +15,7 @@ Source repository for specialized Antigravity (`agy`) role agents. Each narrow r
 | Domain | Catalog | Built Plugins |
 |---|---|---|
 | `cybersecurity` | [cybersecurity/README.md](cybersecurity/README.md) | 12 / 12 complete (`cyber-cve-researcher`, `cyber-auditor`, `cyber-architect`, `cyber-implementer`, `cyber-incident-responder`, `cyber-threat-intel`, `cyber-forensics`, `cyber-pentester`, `cyber-risk-manager`, `cyber-compliance`, `cyber-lead`, `cyber-educator` — `v0.1.0`–`v0.2.0`) |
-| `creative` | [creative/README.md](creative/README.md) | 5 / 6 complete — Batch 1 & 2 installed (`creative-director`, `creative-video-editor`, `creative-motion-animator`, `creative-audio-caption`, `creative-visual-designer` `v0.1.0`); Batch 3 (`creative-3d-artist`) planned |
+| `creative` | [creative/README.md](creative/README.md) | 6 / 6 complete (`creative-director`, `creative-video-editor`, `creative-motion-animator`, `creative-audio-caption`, `creative-visual-designer`, `creative-3d-artist` — `v0.1.0`) |
 
 ## Build and Install Workflow
 
