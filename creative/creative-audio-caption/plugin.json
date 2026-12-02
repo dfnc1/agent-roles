@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "creative-audio-caption",
   "displayName": "Creative Audio & Caption Producer",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "CPU-only audio post-production, Indonesian/English voiceover synthesis, faster-whisper word alignment, stylized SRT/ASS karaoke captions, BGM ducking, and two-pass EBU R 128 loudness mastering.",
   "license": "MIT",
   "keywords": [

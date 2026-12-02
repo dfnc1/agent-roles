@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "creative-motion-animator",
   "displayName": "Creative Motion Animator",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "CPU-only 2D motion designer and programmatic animator using local HyperFrames (Apache-2.0, telemetry-free), Manim Community with Typst (MIT, LaTeX-free), and deterministic visual QA.",
   "license": "MIT",
   "keywords": [

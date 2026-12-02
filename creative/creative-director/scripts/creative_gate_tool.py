@@ -39,6 +39,7 @@ SPECIALIST_ROLES = {
     "creative-3d-artist",
 }
 VALID_WORKFLOW_MODES = {"audio_first", "visual_first"}
+VALID_POLISH_TIERS = {"raw_lofi", "clean_simple", "studio_polished"}
 VALID_SHOT_STATUSES = {"planned", "in_progress", "rendered", "approved", "blocked"}
 VALID_ASSET_KINDS = {
     "footage",
@@ -285,6 +286,8 @@ def cmd_init_plan(args: argparse.Namespace) -> int:
         "title": args.title,
         "commercial": not args.non_commercial,
         "workflow_mode": args.workflow_mode,
+        "polish_tier": args.polish_tier,
+        "excluded_elements": [],
         "delivery_profile": args.profile,
         "target_duration_s": float(args.duration),
         "fps": int(args.fps),
@@ -328,7 +331,7 @@ def cmd_init_plan(args: argparse.Namespace) -> int:
                 "timestamp_utc": now_utc,
                 "category": "format",
                 "subject": "delivery_profile",
-                "decision": f"Locked delivery profile to {args.profile} ({args.workflow_mode})",
+                "decision": f"Locked delivery profile to {args.profile} ({args.workflow_mode}, polish_tier={args.polish_tier})",
                 "rationale": "Initialized production blueprint.",
             }
         ],
@@ -369,6 +372,14 @@ def validate_plan_data(plan: Any, profiles: dict[str, Any]) -> tuple[list[str], 
     wf = plan.get("workflow_mode")
     if wf not in VALID_WORKFLOW_MODES:
         errors.append(f"Invalid workflow_mode '{wf}'; must be one of {sorted(VALID_WORKFLOW_MODES)}.")
+
+    polish_tier = plan.get("polish_tier", "clean_simple")
+    if polish_tier not in VALID_POLISH_TIERS:
+        errors.append(f"Invalid polish_tier '{polish_tier}'; must be one of {sorted(VALID_POLISH_TIERS)}.")
+
+    excluded = plan.get("excluded_elements", [])
+    if not isinstance(excluded, list) or any(not isinstance(item, str) or not item.strip() for item in excluded):
+        errors.append("'excluded_elements' must be a list of non-empty strings when provided.")
 
     prof_id = plan.get("delivery_profile")
     if prof_id not in profiles:
@@ -454,6 +465,10 @@ def validate_plan_data(plan: Any, profiles: dict[str, Any]) -> tuple[list[str], 
             owner = shot.get("owner_role")
             if owner not in SPECIALIST_ROLES:
                 errors.append(f"Shot {sid}: invalid owner_role '{owner}'; must be one of {sorted(SPECIALIST_ROLES)}.")
+            elif polish_tier == "raw_lofi" and owner in {"creative-3d-artist", "creative-motion-animator"}:
+                warnings.append(
+                    f"Shot {sid} assigns '{owner}' under polish_tier='raw_lofi'; confirm whether 3D/kinetic motion is truly intended or can be cut/simplified."
+                )
 
             status = shot.get("status")
             if status not in VALID_SHOT_STATUSES:
@@ -1201,6 +1216,7 @@ def build_parser() -> argparse.ArgumentParser:
     sp.add_argument("--title", required=True)
     sp.add_argument("--profile", default="universal_9x16")
     sp.add_argument("--workflow-mode", default="audio_first", choices=sorted(VALID_WORKFLOW_MODES))
+    sp.add_argument("--polish-tier", default="clean_simple", choices=sorted(VALID_POLISH_TIERS))
     sp.add_argument("--duration", type=float, default=15.0)
     sp.add_argument("--fps", type=int, default=30)
     sp.add_argument("--non-commercial", action="store_true")

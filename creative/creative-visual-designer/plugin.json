@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "creative-visual-designer",
   "displayName": "Creative Visual Designer",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "CPU-only visual designer producing W3C DTCG 2025.10 brand kits, high-CTR thumbnails and vertical covers with mobile-legibility QA, transparent Typst/Satori vector plates, and zero-browser D2 diagrams.",
   "license": "MIT",
   "keywords": [

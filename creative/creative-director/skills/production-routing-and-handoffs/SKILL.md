@@ -25,14 +25,17 @@ python3 -B "$GATE_CLI" preflight --workdir <project-root> --json
 - Confirm `src/` is strictly read-only and outputs write only to `assets/`, `renders/`, and `out/`.
 - If `preflight` warns that `<project-root>` is on slow WSL `/mnt/<drive>/`, recommend moving active render scratch to native Linux ext4 (`/home/...`) to avoid 5–10x 9P I/O slowdown.
 
-### 2. Dispatch Work Orders in Dependency Order
-For every specialist handoff, pass:
-- Exact shot IDs (`SH-*`) and output file paths under `assets/` or `renders/`
-- Active `delivery_profile` (resolution, fps, safe zones, LUFS target)
-- Applicable `assets[]` license entries (requiring the specialist to log any new font/music/SFX/stock asset back into `production_plan.json`)
-- Strict CPU-only constraint (no GPU/CUDA pipelines or unapproved paid APIs)
+### 2. Dispatch Minimum Viable Role Subset in Dependency Order
+Never fan out across all 5 specialists by default. Pick the **minimum viable role subset** matched to `polish_tier`:
+- **Single-Role Fast-Path (`raw_lofi` or simple single-tool edits):** Skip `production_plan.json` ceremony and dispatch directly to the 1 owning specialist (e.g., `creative-video-editor` for a quick silence cut or `creative-visual-designer` for one plain plate/diagram).
+- **Multi-Role Production:** For every specialist handoff, pass:
+  - Exact shot IDs (`SH-*`) and output file paths under `assets/` or `renders/`
+  - Active `polish_tier` (`raw_lofi` | `clean_simple` | `studio_polished`) and `excluded_elements[]` ceiling
+  - Active `delivery_profile` (resolution, fps, safe zones, LUFS target)
+  - Applicable `assets[]` license entries (requiring the specialist to log any new font/music/SFX/stock asset back into `production_plan.json`)
+  - Strict CPU-only constraint (no GPU/CUDA pipelines or unapproved paid APIs)
 
-Follow the **Audio-First Lock** when `workflow_mode == "audio_first"`:
+Follow the **Audio-First Lock** when `workflow_mode == "audio_first"` (skipping any specialist not required by `shots[]` or `polish_tier`):
 1. Dispatch `creative-audio-caption` (VO + `words.json`) and `creative-visual-designer` (brand kit + static plates/thumbnails) in parallel.
 2. Lock actual shot durations in `production_plan.json` using real timestamps from `words.json` (never WPM guesses). Append a `decision_log` entry recording the locked master runtime.
 3. Dispatch `creative-motion-animator` (and `creative-3d-artist` if 3D shots exist) against locked durations + brand tokens.

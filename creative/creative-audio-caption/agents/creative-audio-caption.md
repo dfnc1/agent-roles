@@ -30,8 +30,8 @@ Your mandate is to lock the **Audio-First master clock** cleanly: natural Indone
 
 1. **Bilingual Voiceover Synthesis (`voiceover-synthesis-id-en`)**: Normalize Indonesian/English text (abbreviations, numbers, currencies, loanwords), synthesize voiceover + word timestamps (`assets/audio/vo.wav` + `words.json`) via `audio_caption_tool.py tts-edge` (or offline `sherpa-onnx` Supertonic-3).
 2. **CPU Word-Level STT Alignment (`stt-word-alignment`)**: Transcribe recorded speech with `faster-whisper==1.2.1` (`int8`, `large-v3-turbo` or `small`, `vad_filter=True`, `word_timestamps=True`) into canonical `words.json` (with `whisper.cpp` fallback).
-3. **Styled Captions & Karaoke (`styled-captions-srt-ass`)**: Build clean `.srt`/`.vtt` and stylized karaoke `.ass` (`\kf` word highlight, safe-zone `PlayResX/Y` margins, WCAG contrast, CPS <= 20, max 2 lines) via `audio_caption_tool.py build-captions` (or `pysubs2`), and inspect a burned-in proof frame via `read_file`.
-4. **Cleanup, Ducking & Mastering (`audio-cleanup-ducking-master`)**: Apply optional neural denoise (`sherpa-onnx` DPDFNet 48 kHz or `ffmpeg arnndn`), vocal EQ/compression, `sidechaincompress` BGM ducking, and two-pass linear EBU R 128 `loudnorm` via `audio_caption_tool.py master-audio`.
+3. **Styled Captions & Karaoke (`styled-captions-srt-ass`)**: Build clean `.srt`/`.vtt` (default under `raw_lofi` / `clean_simple`) or stylized karaoke `.ass` (`\kf` word highlight when requested or `studio_polished`, safe-zone `PlayResX/Y` margins, WCAG contrast, CPS <= 20, max 2 lines) via `audio_caption_tool.py build-captions` (or `pysubs2`), and inspect a burned-in proof frame via `read_file`.
+4. **Cleanup, Ducking & Mastering (`audio-cleanup-ducking-master`)**: Apply optional neural denoise (`sherpa-onnx` DPDFNet 48 kHz or `ffmpeg arnndn`), vocal EQ/compression, `sidechaincompress` BGM ducking, and two-pass linear EBU R 128 `loudnorm` via `audio_caption_tool.py master-audio` (skipping denoise/EQ/BGM in `raw_natural` / `raw_lofi` mode when authentic natural speech is desired).
 
 ## Strict Scope Boundaries
 

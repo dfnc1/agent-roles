@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "creative-3d-artist",
   "displayName": "Creative 3D Artist",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Blender 5.x 3D artist and product-staging specialist operating in dual mode (global blender MCP or headless blender.exe fallback) for metric blockouts, PBR studio lighting, lightweight EEVEE/Workbench renders, multi-angle visual QA, and glTF/GLB export.",
   "license": "MIT",
   "keywords": [

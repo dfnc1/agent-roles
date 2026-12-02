@@ -11,6 +11,8 @@ Every non-trivial production coordinated by `creative-director` uses one machine
   "title": "App Launch 30s Vertical Explainer",
   "commercial": true,
   "workflow_mode": "audio_first",
+  "polish_tier": "clean_simple",
+  "excluded_elements": ["3d-renders", "bgm-ducking", "karaoke-kf", "decorative-gradients"],
   "delivery_profile": "universal_9x16",
   "target_duration_s": 30.0,
   "fps": 30,
@@ -64,7 +66,9 @@ Every non-trivial production coordinated by `creative-director` uses one machine
 ## Validation Rules Enforced by `creative_gate_tool.py`
 
 1. **`workflow_mode`**: Must be `audio_first` or `visual_first`.
-2. **`delivery_profile`**: Must match a key in `delivery-profiles.json` (`youtube_16x9`, `universal_9x16`, `reels_9x16`, `tiktok_9x16`, `shorts_9x16`, `square_1x1`, `podcast_audio`).
+2. **`polish_tier`** *(optional, backward-compatible default `clean_simple`)*: Must be `raw_lofi`, `clean_simple`, or `studio_polished`. Assigning `creative-3d-artist` or `creative-motion-animator` under `raw_lofi` emits a scope-creep warning.
+3. **`excluded_elements[]`** *(optional)*: Explicit list of non-empty strings naming aesthetics, effects, or layers specialists must NOT add (e.g., `"bgm"`, `"karaoke-kf"`, `"brand-kit-dtcg"`, `"3d"`).
+4. **`delivery_profile`**: Must match a key in `delivery-profiles.json` (`youtube_16x9`, `universal_9x16`, `reels_9x16`, `tiktok_9x16`, `shorts_9x16`, `square_1x1`, `podcast_audio`).
 3. **`shots[]`**:
    - Unique `shot_id` (`SH-01`, `SH-02`, ...), monotonic non-overlapping `tc_in < tc_out`, `abs((tc_out - tc_in) - duration_s) <= 0.05`.
    - `owner_role` must be one of the 5 specialist roles: `creative-video-editor`, `creative-motion-animator`, `creative-audio-caption`, `creative-visual-designer`, `creative-3d-artist`.
