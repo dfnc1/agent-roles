@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "creative-visual-designer",
+  "displayName": "Creative Visual Designer",
+  "version": "0.1.0",
+  "description": "CPU-only visual designer producing W3C DTCG 2025.10 brand kits, high-CTR thumbnails and vertical covers with mobile-legibility QA, transparent Typst/Satori vector plates, and zero-browser D2 diagrams.",
+  "license": "MIT",
+  "keywords": [
+    "creative",
+    "visual-design",
+    "brand-kit",
+    "design-tokens",
+    "thumbnails",
+    "typst",
+    "d2",
+    "resvg",
+    "satori",
+    "wcag"
+  ],
+  "suggestedPrompts": [
+    "Create a W3C DTCG 2025.10 brand-kit.tokens.json and DESIGN.md, validate WCAG contrast, and export CSS, Typst, D2, and ASS tokens.",
+    "Design a 1920x1080 YouTube thumbnail (<2 MB), burn safe-zone guides, and inspect the 320x180 and 168x94 mobile legibility proof.",
+    "Render a transparent Typst lower-third vector plate and a D2 TALA architecture diagram in assets/visuals/ with visual QA."
+  ]
+}

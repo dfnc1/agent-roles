@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "creative-audio-caption",
+  "displayName": "Creative Audio & Caption Producer",
+  "version": "0.1.0",
+  "description": "CPU-only audio post-production, Indonesian/English voiceover synthesis, faster-whisper word alignment, stylized SRT/ASS karaoke captions, BGM ducking, and two-pass EBU R 128 loudness mastering.",
+  "license": "MIT",
+  "keywords": [
+    "creative",
+    "audio",
+    "voiceover",
+    "tts",
+    "stt",
+    "captions",
+    "subtitles",
+    "karaoke",
+    "loudnorm",
+    "indonesian"
+  ],
+  "suggestedPrompts": [
+    "Synthesize a natural Indonesian voiceover (id-ID-GadisNeural) with WordBoundary timestamps into assets/audio/vo.wav and words.json.",
+    "Transcribe src/talk.mp4 on CPU with faster-whisper int8 and generate universal_9x16 karaoke .ass and .srt captions.",
+    "Clean up assets/audio/vo.wav, duck assets/audio/bgm.mp3 underneath speech, and two-pass master to -14 LUFS / -1.5 dBTP."
+  ]
+}
