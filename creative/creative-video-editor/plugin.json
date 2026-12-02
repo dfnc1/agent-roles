@@ -1,0 +1,24 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "creative-video-editor",
+  "displayName": "Creative Video Editor",
+  "version": "0.1.0",
+  "description": "Non-destructive CPU-only video editor and post-production specialist using pinned ffmpeg-skill MCP, WyattBlue/auto-editor, and FFmpeg 8 for rough cuts, reframing, compositing, NLE export, and delivery encoding.",
+  "license": "MIT",
+  "keywords": [
+    "creative",
+    "video-editor",
+    "ffmpeg",
+    "auto-editor",
+    "post-production",
+    "rough-cut",
+    "otio",
+    "fcpxml",
+    "reframe"
+  ],
+  "suggestedPrompts": [
+    "Probe src/raw_talk.mp4, remove dead-air silence cleanly with auto-editor, and export a rough cut plus Premiere/Resolve FCPXML timeline.",
+    "Reframe renders/master_16x9.mp4 into a 1080x1920 9:16 vertical export with safe-zone framing and BT.709 faststart encoding.",
+    "Assemble renders/motion/*.mp4 with assets/audio/master_mix.wav and captions into out/final.mp4, then verify with contact-sheet stills."
+  ]
+}

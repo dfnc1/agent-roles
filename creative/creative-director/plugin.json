@@ -1,0 +1,24 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "creative-director",
+  "displayName": "Creative Director",
+  "version": "0.1.0",
+  "description": "Creative Director and Video Producer coordinator (CPU-only WSL) owning concepts, scripts, storyboards, 6-role creative routing, licensing hygiene, and deterministic FFmpeg/FFprobe delivery QA gates.",
+  "license": "MIT",
+  "keywords": [
+    "creative",
+    "creative-director",
+    "video-production",
+    "storyboard",
+    "delivery-qa",
+    "ebu-r128",
+    "itu-bs1770",
+    "safe-zones",
+    "orchestration"
+  ],
+  "suggestedPrompts": [
+    "Build a creative brief, Audio-First script, and validated production_plan.json for a 30-second 9:16 product explainer.",
+    "Route this approved production plan across our creative specialists with clear handoffs and non-destructive output paths.",
+    "Run the final delivery QA gate on out/final.mp4 (universal_9x16 profile), generate a safe-zone contact sheet, and issue a PASS/FAIL verdict."
+  ]
+}

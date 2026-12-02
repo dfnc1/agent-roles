@@ -1,0 +1,24 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "creative-motion-animator",
+  "displayName": "Creative Motion Animator",
+  "version": "0.1.0",
+  "description": "CPU-only 2D motion designer and programmatic animator using local HyperFrames (Apache-2.0, telemetry-free), Manim Community with Typst (MIT, LaTeX-free), and deterministic visual QA.",
+  "license": "MIT",
+  "keywords": [
+    "creative",
+    "motion-design",
+    "animation",
+    "hyperframes",
+    "manim",
+    "typst",
+    "gsap",
+    "kinetic-typography",
+    "explainer"
+  ],
+  "suggestedPrompts": [
+    "Build a 10-second 9:16 kinetic typography product promo using HyperFrames within universal_9x16 safe zones and render to renders/motion/promo.mp4.",
+    "Animate a binary-search algorithm explainer in Manim Community (LaTeX-free via manim[typst]) and render a transparent overlay for compositing.",
+    "Run motion visual QA (lint, check, snapshot stills, and ffprobe verification) on renders/motion/ before handoff."
+  ]
+}
