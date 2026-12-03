@@ -28,7 +28,7 @@ Never sign off on a 3D asset from Python exit code `0` alone.
 - **In Headless CLI Mode:** Render 4 canonical QA views (`front`, `three_quarter`, `side`, `top` or `back`) to `assets/3d/renders/qa/` and assemble a 2×2 studio matte contact sheet:
 ```bash
 TOOL="$HOME/.gemini/config/plugins/creative-3d-artist/scripts/blender_scene_tool.py"
-[ -f "$TOOL" ] || TOOL="/home/dian/projects/Roles-Agent/creative/creative-3d-artist/scripts/blender_scene_tool.py"
+[ -f "$TOOL" ] || TOOL="./creative/creative-3d-artist/scripts/blender_scene_tool.py"
 
 python3 -B "$TOOL" contact-sheet \
   --inputs assets/3d/renders/qa/angle_hero.png \

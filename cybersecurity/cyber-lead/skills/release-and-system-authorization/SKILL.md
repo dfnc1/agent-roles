@@ -30,7 +30,7 @@ For a Tier-1 launch or major architectural change, collect concrete evidence art
 
 ```bash
 LEAD_CLI="$HOME/.gemini/config/plugins/cyber-lead/scripts/program_gate_tool.py"
-[ -f "$LEAD_CLI" ] || LEAD_CLI="/home/dian/projects/Roles-Agent/cybersecurity/cyber-lead/scripts/program_gate_tool.py"
+[ -f "$LEAD_CLI" ] || LEAD_CLI="./cybersecurity/cyber-lead/scripts/program_gate_tool.py"
 
 python3 -B "$LEAD_CLI" init-gate release-gate.json --system "<System Name>"
 python3 -B "$LEAD_CLI" validate-gate release-gate.json --as-of YYYY-MM-DD --strict --json

@@ -38,7 +38,7 @@ When tracking multi-finding remediations (from `cyber-auditor`, `cyber-architect
 
 ```bash
 RV_CLI="$HOME/.gemini/config/plugins/cyber-implementer/scripts/remediation_verify.py"
-[ -f "$RV_CLI" ] || RV_CLI="/home/dian/projects/Roles-Agent/cybersecurity/cyber-implementer/scripts/remediation_verify.py"
+[ -f "$RV_CLI" ] || RV_CLI="./cybersecurity/cyber-implementer/scripts/remediation_verify.py"
 
 # Initialize a starter ledger (refuses to overwrite without --force)
 python3 -B "$RV_CLI" init remediation-ledger.json --project "<Project Name>"

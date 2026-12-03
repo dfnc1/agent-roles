@@ -23,7 +23,7 @@ Read [references/ffmpeg-audio-chains.md](references/ffmpeg-audio-chains.md) for 
 ### 2. Vocal Polish, Optional BGM Ducking & Two-Pass Linear `loudnorm`
 ```bash
 AUDIO_CLI="$HOME/.gemini/config/plugins/creative-audio-caption/scripts/audio_caption_tool.py"
-[ -f "$AUDIO_CLI" ] || AUDIO_CLI="/home/dian/projects/Roles-Agent/creative/creative-audio-caption/scripts/audio_caption_tool.py"
+[ -f "$AUDIO_CLI" ] || AUDIO_CLI="./creative/creative-audio-caption/scripts/audio_caption_tool.py"
 
 python3 -B "$AUDIO_CLI" master-audio assets/audio/vo.wav \
   --out assets/audio/master_mix.wav \

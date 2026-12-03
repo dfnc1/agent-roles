@@ -44,7 +44,7 @@ Run the offline validator and renderer:
 
 ```bash
 TM_CLI="$HOME/.gemini/config/plugins/cyber-architect/scripts/threat_model_tool.py"
-[ -f "$TM_CLI" ] || TM_CLI="/home/dian/projects/Roles-Agent/cybersecurity/cyber-architect/scripts/threat_model_tool.py"
+[ -f "$TM_CLI" ] || TM_CLI="./cybersecurity/cyber-architect/scripts/threat_model_tool.py"
 
 python3 -B "$TM_CLI" validate <model.json> --json
 python3 -B "$TM_CLI" render <model.json> --format all

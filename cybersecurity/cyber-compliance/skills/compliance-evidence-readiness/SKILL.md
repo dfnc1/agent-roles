@@ -27,7 +27,7 @@ For every applicable control in the compliance matrix (`compliance-soa.json`):
 
 ```bash
 CM_CLI="$HOME/.gemini/config/plugins/cyber-compliance/scripts/compliance_matrix_tool.py"
-[ -f "$CM_CLI" ] || CM_CLI="/home/dian/projects/Roles-Agent/cybersecurity/cyber-compliance/scripts/compliance_matrix_tool.py"
+[ -f "$CM_CLI" ] || CM_CLI="./cybersecurity/cyber-compliance/scripts/compliance_matrix_tool.py"
 
 python3 -B "$CM_CLI" validate compliance-soa.json --as-of YYYY-MM-DD --check-paths . --strict --json
 python3 -B "$CM_CLI" render compliance-soa.json --as-of YYYY-MM-DD

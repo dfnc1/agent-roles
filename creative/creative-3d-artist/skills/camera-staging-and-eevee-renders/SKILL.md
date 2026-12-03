@@ -41,7 +41,7 @@ Never invent arbitrary frame counts when rendering for a multi-agent video proje
 Encode rendered PNG sequences deterministically using `scripts/blender_scene_tool.py`:
 ```bash
 TOOL="$HOME/.gemini/config/plugins/creative-3d-artist/scripts/blender_scene_tool.py"
-[ -f "$TOOL" ] || TOOL="/home/dian/projects/Roles-Agent/creative/creative-3d-artist/scripts/blender_scene_tool.py"
+[ -f "$TOOL" ] || TOOL="./creative/creative-3d-artist/scripts/blender_scene_tool.py"
 
 # Transparent 3D overlay -> VP9 Alpha WebM (yuva420p)
 python3 -B "$TOOL" png-seq-to-video \

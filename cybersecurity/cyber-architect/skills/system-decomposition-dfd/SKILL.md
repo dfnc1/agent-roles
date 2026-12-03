@@ -44,7 +44,7 @@ Locate the offline CLI (installed path first, source path fallback):
 
 ```bash
 TM_CLI="$HOME/.gemini/config/plugins/cyber-architect/scripts/threat_model_tool.py"
-[ -f "$TM_CLI" ] || TM_CLI="/home/dian/projects/Roles-Agent/cybersecurity/cyber-architect/scripts/threat_model_tool.py"
+[ -f "$TM_CLI" ] || TM_CLI="./cybersecurity/cyber-architect/scripts/threat_model_tool.py"
 
 # Starter scaffold (if starting from scratch)
 python3 -B "$TM_CLI" init <model.json> --name "<System Name>"

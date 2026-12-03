@@ -55,7 +55,7 @@ Run the bundled deterministic verifier against every modified file/directory:
 
 ```bash
 RV_CLI="$HOME/.gemini/config/plugins/cyber-implementer/scripts/remediation_verify.py"
-[ -f "$RV_CLI" ] || RV_CLI="/home/dian/projects/Roles-Agent/cybersecurity/cyber-implementer/scripts/remediation_verify.py"
+[ -f "$RV_CLI" ] || RV_CLI="./cybersecurity/cyber-implementer/scripts/remediation_verify.py"
 
 python3 -B "$RV_CLI" check-hardening <path> --kind auto --json
 ```

@@ -19,7 +19,7 @@ Prefer the globally installed script and fall back to the plugin source tree whe
 
 ```bash
 SCRIPT="$HOME/.gemini/config/plugins/cyber-auditor/scripts/config_audit.py"
-[ -f "$SCRIPT" ] || SCRIPT="/home/dian/projects/Roles-Agent/cybersecurity/cyber-auditor/scripts/config_audit.py"
+[ -f "$SCRIPT" ] || SCRIPT="./cybersecurity/cyber-auditor/scripts/config_audit.py"
 
 python3 "$SCRIPT" <target-path> --json
 ```

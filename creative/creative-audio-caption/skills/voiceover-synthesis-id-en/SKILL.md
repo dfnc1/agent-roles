@@ -23,7 +23,7 @@ Use the bundled CLI (runs pinned `edge-tts==7.4.2` via `uv run`, automatically e
 
 ```bash
 AUDIO_CLI="$HOME/.gemini/config/plugins/creative-audio-caption/scripts/audio_caption_tool.py"
-[ -f "$AUDIO_CLI" ] || AUDIO_CLI="/home/dian/projects/Roles-Agent/creative/creative-audio-caption/scripts/audio_caption_tool.py"
+[ -f "$AUDIO_CLI" ] || AUDIO_CLI="./creative/creative-audio-caption/scripts/audio_caption_tool.py"
 
 uv run --no-project --with "edge-tts==7.4.2" python3 -B "$AUDIO_CLI" tts-edge \
   --text-file assets/audio/script_spoken.txt \

@@ -27,7 +27,7 @@ Sequence acquisition strictly from most volatile to least volatile:
 
 ```bash
 DF_CLI="$HOME/.gemini/config/plugins/cyber-forensics/scripts/forensics_tool.py"
-[ -f "$DF_CLI" ] || DF_CLI="/home/dian/projects/Roles-Agent/cybersecurity/cyber-forensics/scripts/forensics_tool.py"
+[ -f "$DF_CLI" ] || DF_CLI="./cybersecurity/cyber-forensics/scripts/forensics_tool.py"
 
 python3 -B "$DF_CLI" hash-manifest <evidence-dir-or-file> --output manifest.json --case <CASE-ID> --collector "<Analyst>"
 python3 -B "$DF_CLI" verify-manifest manifest.json --root <evidence-dir-or-file> --json

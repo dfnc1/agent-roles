@@ -32,7 +32,7 @@ Inventory all four blast-radius dimensions before recommending containment:
 
 ```bash
 IR_CLI="$HOME/.gemini/config/plugins/cyber-incident-responder/scripts/ir_ledger_tool.py"
-[ -f "$IR_CLI" ] || IR_CLI="/home/dian/projects/Roles-Agent/cybersecurity/cyber-incident-responder/scripts/ir_ledger_tool.py"
+[ -f "$IR_CLI" ] || IR_CLI="./cybersecurity/cyber-incident-responder/scripts/ir_ledger_tool.py"
 
 python3 -B "$IR_CLI" init incident-ledger.json --incident "<Short Incident Title>"
 python3 -B "$IR_CLI" validate incident-ledger.json --json

@@ -18,7 +18,7 @@ Read [references/creative-6-role-routing-map.md](references/creative-6-role-rout
 Run preflight before dispatching specialist renders:
 ```bash
 GATE_CLI="$HOME/.gemini/config/plugins/creative-director/scripts/creative_gate_tool.py"
-[ -f "$GATE_CLI" ] || GATE_CLI="/home/dian/projects/Roles-Agent/creative/creative-director/scripts/creative_gate_tool.py"
+[ -f "$GATE_CLI" ] || GATE_CLI="./creative/creative-director/scripts/creative_gate_tool.py"
 
 python3 -B "$GATE_CLI" preflight --workdir <project-root> --json
 ```

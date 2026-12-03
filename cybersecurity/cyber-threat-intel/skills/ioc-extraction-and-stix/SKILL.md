@@ -20,7 +20,7 @@ Run the bundled extractor to pull candidate indicators without clicking or resol
 
 ```bash
 CTI_CLI="$HOME/.gemini/config/plugins/cyber-threat-intel/scripts/cti_tool.py"
-[ -f "$CTI_CLI" ] || CTI_CLI="/home/dian/projects/Roles-Agent/cybersecurity/cyber-threat-intel/scripts/cti_tool.py"
+[ -f "$CTI_CLI" ] || CTI_CLI="./cybersecurity/cyber-threat-intel/scripts/cti_tool.py"
 
 python3 -B "$CTI_CLI" extract-iocs <advisory.txt> --json > iocs.json
 ```

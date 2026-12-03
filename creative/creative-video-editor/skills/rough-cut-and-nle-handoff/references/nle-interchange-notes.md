@@ -22,6 +22,6 @@
 
 ## WSL ↔ Windows NLE Path Handling
 
-- When exporting a timeline that the user will open in **Windows DaVinci Resolve, Premiere Pro, or Kdenlive**, Linux `/home/dian/...` paths appear as `Media Offline` unless either:
+- When exporting a timeline that the user will open in **Windows DaVinci Resolve, Premiere Pro, or Kdenlive**, Linux `/home/<user>/...` paths appear as `Media Offline` unless either:
   - Source media is placed in a shared project folder copied/accessible via `\\wsl$\Ubuntu\home\...` or `/mnt/c/...` (after Linux rendering finishes), OR
   - The user uses the NLE's **Relink Media** dialog pointing to the `src/` folder (standard 2-click studio workflow).

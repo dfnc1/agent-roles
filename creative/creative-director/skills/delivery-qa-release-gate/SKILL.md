@@ -17,7 +17,7 @@ Read [references/delivery-profiles.json](references/delivery-profiles.json) for 
 ### 1. Run Deterministic Technical, Signal & Plan Audit
 ```bash
 GATE_CLI="$HOME/.gemini/config/plugins/creative-director/scripts/creative_gate_tool.py"
-[ -f "$GATE_CLI" ] || GATE_CLI="/home/dian/projects/Roles-Agent/creative/creative-director/scripts/creative_gate_tool.py"
+[ -f "$GATE_CLI" ] || GATE_CLI="./creative/creative-director/scripts/creative_gate_tool.py"
 
 python3 -B "$GATE_CLI" audit-delivery <out/master.mp4> \
   --profile universal_9x16 \

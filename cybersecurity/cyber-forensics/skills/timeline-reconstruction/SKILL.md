@@ -26,7 +26,7 @@ Prepare normalized JSON/JSONL event exports (`timestamp`, `source`, `artifact`, 
 
 ```bash
 DF_CLI="$HOME/.gemini/config/plugins/cyber-forensics/scripts/forensics_tool.py"
-[ -f "$DF_CLI" ] || DF_CLI="/home/dian/projects/Roles-Agent/cybersecurity/cyber-forensics/scripts/forensics_tool.py"
+[ -f "$DF_CLI" ] || DF_CLI="./cybersecurity/cyber-forensics/scripts/forensics_tool.py"
 
 python3 -B "$DF_CLI" merge-timeline <source1.jsonl> <source2.json> --output super-timeline.json
 ```

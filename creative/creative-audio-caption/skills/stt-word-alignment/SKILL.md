@@ -17,7 +17,7 @@ Use `large-v3-turbo` (`int8`, ~1.6–2 GB RAM) for highest Indonesian accuracy, 
 
 ```bash
 AUDIO_CLI="$HOME/.gemini/config/plugins/creative-audio-caption/scripts/audio_caption_tool.py"
-[ -f "$AUDIO_CLI" ] || AUDIO_CLI="/home/dian/projects/Roles-Agent/creative/creative-audio-caption/scripts/audio_caption_tool.py"
+[ -f "$AUDIO_CLI" ] || AUDIO_CLI="./creative/creative-audio-caption/scripts/audio_caption_tool.py"
 
 uv run --no-project --with "faster-whisper==1.2.1" python3 -B "$AUDIO_CLI" stt-align \
   src/talk.mp4 \

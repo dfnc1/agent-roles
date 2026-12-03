@@ -20,7 +20,7 @@ Read [references/dtcg-token-schema.md](references/dtcg-token-schema.md) for the 
 2. **Validate contrast & compile cross-role exports:**
    ```bash
    VIS_CLI="$HOME/.gemini/config/plugins/creative-visual-designer/scripts/visual_qa_tool.py"
-   [ -f "$VIS_CLI" ] || VIS_CLI="/home/dian/projects/Roles-Agent/creative/creative-visual-designer/scripts/visual_qa_tool.py"
+   [ -f "$VIS_CLI" ] || VIS_CLI="./creative/creative-visual-designer/scripts/visual_qa_tool.py"
 
    python3 -B "$VIS_CLI" init-tokens assets/visuals/brand-kit.tokens.json --brand "<Brand Name>"
    python3 -B "$VIS_CLI" validate-tokens assets/visuals/brand-kit.tokens.json --json

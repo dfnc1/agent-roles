@@ -1,6 +1,6 @@
 # Creative Suite 6-Role Routing & Handoff Map
 
-All 6 plugins live in `/home/dian/projects/Roles-Agent/creative/<role>/` and share one non-destructive project layout.
+All 6 plugins live in `creative/<role>/` and share one non-destructive project layout.
 
 ## Shared Non-Destructive Folder Contract
 

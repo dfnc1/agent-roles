@@ -30,7 +30,7 @@ For each module (`MOD-NNN`), specify:
 
 ```bash
 EDU_CLI="$HOME/.gemini/config/plugins/cyber-educator/scripts/learning_program_tool.py"
-[ -f "$EDU_CLI" ] || EDU_CLI="/home/dian/projects/Roles-Agent/cybersecurity/cyber-educator/scripts/learning_program_tool.py"
+[ -f "$EDU_CLI" ] || EDU_CLI="./cybersecurity/cyber-educator/scripts/learning_program_tool.py"
 
 python3 -B "$EDU_CLI" init-curriculum curriculum.json --program "<Program Name>"
 python3 -B "$EDU_CLI" validate-curriculum curriculum.json --as-of YYYY-MM-DD --strict --json

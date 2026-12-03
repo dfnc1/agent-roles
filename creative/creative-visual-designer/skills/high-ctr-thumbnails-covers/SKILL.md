@@ -23,7 +23,7 @@ Read [references/thumbnail-safe-zones.md](references/thumbnail-safe-zones.md) fo
 3. **Run Mandatory Mobile-Legibility & Safe-Zone Proof:**
    ```bash
    VIS_CLI="$HOME/.gemini/config/plugins/creative-visual-designer/scripts/visual_qa_tool.py"
-   [ -f "$VIS_CLI" ] || VIS_CLI="/home/dian/projects/Roles-Agent/creative/creative-visual-designer/scripts/visual_qa_tool.py"
+   [ -f "$VIS_CLI" ] || VIS_CLI="./creative/creative-visual-designer/scripts/visual_qa_tool.py"
 
    python3 -B "$VIS_CLI" mobile-proof assets/visuals/thumbnails/thumb_16x9.png \
      --profile youtube_16x9 \

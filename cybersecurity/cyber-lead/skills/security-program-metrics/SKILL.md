@@ -27,7 +27,7 @@ Every metric (`KPI-NNN` / `KRI-NNN`) MUST define: `csf_function` (`GV`–`RC`), 
 
 ```bash
 LEAD_CLI="$HOME/.gemini/config/plugins/cyber-lead/scripts/program_gate_tool.py"
-[ -f "$LEAD_CLI" ] || LEAD_CLI="/home/dian/projects/Roles-Agent/cybersecurity/cyber-lead/scripts/program_gate_tool.py"
+[ -f "$LEAD_CLI" ] || LEAD_CLI="./cybersecurity/cyber-lead/scripts/program_gate_tool.py"
 
 python3 -B "$LEAD_CLI" init-metrics security-metrics.json --org "<Org Name>"
 python3 -B "$LEAD_CLI" validate-metrics security-metrics.json --strict --json

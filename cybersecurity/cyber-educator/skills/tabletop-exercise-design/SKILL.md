@@ -30,7 +30,7 @@ Build 3–5 escalating injects (`INJ-001`..`INJ-005`) with monotonically increas
 
 ```bash
 EDU_CLI="$HOME/.gemini/config/plugins/cyber-educator/scripts/learning_program_tool.py"
-[ -f "$EDU_CLI" ] || EDU_CLI="/home/dian/projects/Roles-Agent/cybersecurity/cyber-educator/scripts/learning_program_tool.py"
+[ -f "$EDU_CLI" ] || EDU_CLI="./cybersecurity/cyber-educator/scripts/learning_program_tool.py"
 
 python3 -B "$EDU_CLI" init-ttx ttx-package.json --scenario "<Scenario Title>"
 python3 -B "$EDU_CLI" validate-ttx ttx-package.json --strict --json

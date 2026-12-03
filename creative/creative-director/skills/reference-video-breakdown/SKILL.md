@@ -20,7 +20,7 @@ Extracts objective structural measurements from a local reference clip when the 
 1. Measure technical specs and signal profile using `creative_gate_tool.py`:
    ```bash
    GATE_CLI="$HOME/.gemini/config/plugins/creative-director/scripts/creative_gate_tool.py"
-   [ -f "$GATE_CLI" ] || GATE_CLI="/home/dian/projects/Roles-Agent/creative/creative-director/scripts/creative_gate_tool.py"
+   [ -f "$GATE_CLI" ] || GATE_CLI="./creative/creative-director/scripts/creative_gate_tool.py"
 
    python3 -B "$GATE_CLI" audit-delivery <src/reference.mp4> --profile universal_9x16 --genre fast_social --json
    python3 -B "$GATE_CLI" contact-sheet <src/reference.mp4> --profile universal_9x16 --cols 4 --rows 3 --out renders/ref_breakdown.png

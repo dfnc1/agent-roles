@@ -30,7 +30,7 @@ Attach concrete leading indicators (e.g., `% of Tier 1 vendors overdue on annual
 
 ```bash
 RM_CLI="$HOME/.gemini/config/plugins/cyber-risk-manager/scripts/risk_register_tool.py"
-[ -f "$RM_CLI" ] || RM_CLI="/home/dian/projects/Roles-Agent/cybersecurity/cyber-risk-manager/scripts/risk_register_tool.py"
+[ -f "$RM_CLI" ] || RM_CLI="./cybersecurity/cyber-risk-manager/scripts/risk_register_tool.py"
 
 python3 -B "$RM_CLI" init risk-register.json --org "<Org Name>"
 python3 -B "$RM_CLI" validate risk-register.json --as-of YYYY-MM-DD --strict --json

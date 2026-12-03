@@ -17,7 +17,7 @@ Read [references/ass-safe-zone-styles.md](references/ass-safe-zone-styles.md) fo
 ### 1. Generate `.srt` + Stylized Karaoke `.ass`
 ```bash
 AUDIO_CLI="$HOME/.gemini/config/plugins/creative-audio-caption/scripts/audio_caption_tool.py"
-[ -f "$AUDIO_CLI" ] || AUDIO_CLI="/home/dian/projects/Roles-Agent/creative/creative-audio-caption/scripts/audio_caption_tool.py"
+[ -f "$AUDIO_CLI" ] || AUDIO_CLI="./creative/creative-audio-caption/scripts/audio_caption_tool.py"
 
 python3 -B "$AUDIO_CLI" build-captions assets/audio/words.json \
   --profile universal_9x16 \

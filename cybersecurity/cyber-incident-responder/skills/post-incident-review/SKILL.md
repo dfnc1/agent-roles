@@ -43,7 +43,7 @@ Validate and render the final PIR report offline:
 
 ```bash
 IR_CLI="$HOME/.gemini/config/plugins/cyber-incident-responder/scripts/ir_ledger_tool.py"
-[ -f "$IR_CLI" ] || IR_CLI="/home/dian/projects/Roles-Agent/cybersecurity/cyber-incident-responder/scripts/ir_ledger_tool.py"
+[ -f "$IR_CLI" ] || IR_CLI="./cybersecurity/cyber-incident-responder/scripts/ir_ledger_tool.py"
 
 python3 -B "$IR_CLI" validate incident-ledger.json --strict --json
 python3 -B "$IR_CLI" render incident-ledger.json --format markdown

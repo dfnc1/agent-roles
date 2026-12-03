@@ -41,7 +41,7 @@ Read [references/production-plan-schema.md](references/production-plan-schema.md
 ### 3. Validate Programmatically
 ```bash
 GATE_CLI="$HOME/.gemini/config/plugins/creative-director/scripts/creative_gate_tool.py"
-[ -f "$GATE_CLI" ] || GATE_CLI="/home/dian/projects/Roles-Agent/creative/creative-director/scripts/creative_gate_tool.py"
+[ -f "$GATE_CLI" ] || GATE_CLI="./creative/creative-director/scripts/creative_gate_tool.py"
 
 python3 -B "$GATE_CLI" init-plan production_plan.json --title "<Project Title>" --profile universal_9x16 --polish-tier clean_simple
 python3 -B "$GATE_CLI" validate-plan production_plan.json --json

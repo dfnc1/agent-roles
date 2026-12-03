@@ -25,7 +25,7 @@ For each control under **ISO/IEC 27001:2022** (93 Annex A controls across `A.5` 
 
 ```bash
 CM_CLI="$HOME/.gemini/config/plugins/cyber-compliance/scripts/compliance_matrix_tool.py"
-[ -f "$CM_CLI" ] || CM_CLI="/home/dian/projects/Roles-Agent/cybersecurity/cyber-compliance/scripts/compliance_matrix_tool.py"
+[ -f "$CM_CLI" ] || CM_CLI="./cybersecurity/cyber-compliance/scripts/compliance_matrix_tool.py"
 
 python3 -B "$CM_CLI" init compliance-soa.json --org "<Org Name>" --framework "ISO/IEC 27001:2022"
 python3 -B "$CM_CLI" validate compliance-soa.json --as-of YYYY-MM-DD --strict --json

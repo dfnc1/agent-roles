@@ -18,7 +18,7 @@ Read [references/blender-5-api-and-dual-mode.md](references/blender-5-api-and-du
 Always inspect the host Blender environment before issuing `bpy` commands:
 ```bash
 TOOL="$HOME/.gemini/config/plugins/creative-3d-artist/scripts/blender_scene_tool.py"
-[ -f "$TOOL" ] || TOOL="/home/dian/projects/Roles-Agent/creative/creative-3d-artist/scripts/blender_scene_tool.py"
+[ -f "$TOOL" ] || TOOL="./creative/creative-3d-artist/scripts/blender_scene_tool.py"
 
 python3 -B "$TOOL" preflight --workdir <project-root> --json
 ```

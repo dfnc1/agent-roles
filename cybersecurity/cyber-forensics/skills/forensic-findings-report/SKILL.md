@@ -20,7 +20,7 @@ Run offline validation on the case record and evidence manifests:
 
 ```bash
 DF_CLI="$HOME/.gemini/config/plugins/cyber-forensics/scripts/forensics_tool.py"
-[ -f "$DF_CLI" ] || DF_CLI="/home/dian/projects/Roles-Agent/cybersecurity/cyber-forensics/scripts/forensics_tool.py"
+[ -f "$DF_CLI" ] || DF_CLI="./cybersecurity/cyber-forensics/scripts/forensics_tool.py"
 
 python3 -B "$DF_CLI" validate-custody case-record.json --strict --json
 python3 -B "$DF_CLI" render-report case-record.json
