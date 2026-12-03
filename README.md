@@ -1,6 +1,6 @@
-# Roles-Agent
+# agent-roles
 
-Source repository for specialized Antigravity (`agy`) role agents. Each narrow role is packaged as one native Antigravity plugin (`plugin.json`, `skills/`, optional `rules/`, optional `agents/`, optional `mcp_config.json`) and installed globally across all workspaces.
+Source repository for specialized AI agent roles packaged as modular plugins (`plugin.json`, `skills/`, optional `rules/`, optional `agents/`, optional `mcp_config.json`) compatible with Antigravity (`agy`) and other agent harnesses.
 
 ## Conventions
 
